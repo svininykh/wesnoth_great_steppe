@@ -1,2 +1,8 @@
-# wesnoth_great_steppe
-Battles of the Great Steppe
+# Battles of the Great Steppe
+<img width="1942" height="809" alt="BGS_1" src="https://github.com/user-attachments/assets/f66c5777-3e67-4296-a415-701cd3a309c9" />
+Battles of the Great Steppe — задуманная пользовательская сюжетная кампания для открытой пошаговой стратегии Battle for Wesnoth. Проект переносит игрока в художественно переосмысленный мир Великой степи, где три самостоятельные силы должны преодолеть разобщённость и объединиться перед общей угрозой.
+
+Проект опирается на механику Battle for Wesnoth: пошаговые тактические сражения на шестиугольной карте, развитие отрядов, управление ресурсами, влияние местности и времени суток, а также сюжетные решения между сценариями.
+
+<img width="1672" height="940" alt="BGS_2" src="https://github.com/user-attachments/assets/f06ecccd-313b-4127-b9a3-0f67eaa0f0d4" />
+
